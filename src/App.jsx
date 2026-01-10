@@ -11,10 +11,8 @@ function App() {
   const options=Object.keys(currencyInfo);
 
   function swap(){
-    let temp=Amount;
     setAmount(convertedAmount);
     setConvertedAmount(temp);
-    temp=from;
     setFrom(to);
     setTo(temp);
   }

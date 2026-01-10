@@ -10,7 +10,7 @@ function InputBox({
     onCurrencyChange,
     currencyOptions=[]
 }) {
-    const boxId=useId;
+    const boxId=useId();
 
   return (
     <div className={`bg-white p-3 rounded-lg text-sm flex ${className}`}>
